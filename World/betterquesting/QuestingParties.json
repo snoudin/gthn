@@ -1,0 +1,22 @@
+{
+	"parties:9": {
+		"0:10": {
+			"members:9": {
+				"0:10": {
+					"uuid:8": "535ed2b7-659e-3197-9bed-c005b944cf4b",
+					"status:8": "MEMBER"
+				},
+				"1:10": {
+					"uuid:8": "973304b1-2d83-36b3-aded-313d8c170149",
+					"status:8": "OWNER"
+				}
+			},
+			"properties:10": {
+				"betterquesting:10": {
+					"name:8": "GAY Party"
+				}
+			},
+			"partyID:3": 0
+		}
+	}
+}
